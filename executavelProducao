@@ -1,0 +1,15 @@
+#aqui é so pra gente fazer o executavel do programa, nao tem nada a ver com o programa em si
+import os 
+import pandas as py
+import tkinter as tk
+from tkinter import filedialog
+
+# Função para abrir a janela de diálogo e selecionar o arquivo
+def selecionar_arquivo():
+    root = tk.Tk()
+    root.withdraw()  # Oculta a janela principal do Tkinter
+    arquivo = filedialog.askopenfilename(
+        title="Selecione o arquivo Excel",
+        filetypes=[("Arquivos Excel", "*.xlsx *.xls")]
+    )
+    return arquivo
