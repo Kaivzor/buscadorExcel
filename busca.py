@@ -27,5 +27,3 @@ contagem_usuarios = (
 )
 contagem_usuarios.to_excel("contagemUsuarios.xlsx", index=False)
 print("Contagem de comentários por usuário salva em 'contagemUsuarios.xlsx'")
-
-oi pedro
