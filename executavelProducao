@@ -1,4 +1,4 @@
-#aqui é so pra gente fazer o executavel do programa, nao tem nada a ver com o programa em si
+#Criando o Executável do Programa
 import os 
 import pandas as py
 import tkinter as tk
